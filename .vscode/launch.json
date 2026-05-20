@@ -1,0 +1,14 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Spring Boot-BootjpaexampleApplication<bootjpaexample>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.jpa.test.BootjpaexampleApplication",
+      "projectName": "bootjpaexample",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}
